@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Atelier Catalogue",
+  "description": "High-scale local-storage and session-storage e-commerce product catalogue supporting 20,000 products with strict validation, performance instrumentation, and resilient state persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
